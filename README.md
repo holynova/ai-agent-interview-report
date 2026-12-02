@@ -1,7 +1,7 @@
 <p align="right"><a href="README.en.md">English</a></p>
 
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="AI Agent 面试报告 — 近 30 天调研，102 道面试题与参考答案，另有小红书补充版 224 题">
+  <img src="./assets/readme/hero.svg" width="100%" alt="AI Agent 面试报告 — 近 30 天调研，112 道面试题与参考答案，另有小红书补充版 224 题">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
   <a href="https://github.com/holynova/ai-agent-interview-report">GitHub 仓库</a>
 </p>
 
-这是一份程序员面试 AI Agent 开发岗位的调研报告：近 30 天（2026-06-09 至 2026-07-09）覆盖 Reddit、X、Hacker News、GitHub 与 Web 搜索，整理出面试流程、能力要求分类与 102 道具体题目及可直接背诵的参考答案。另有小红书补充版（164 条去重搜索结果、224 道题）。交互版支持搜索、分类筛选与折叠自测。
+这是一份程序员面试 AI Agent 开发岗位的调研报告：近 30 天（2026-06-09 至 2026-07-09）覆盖 Reddit、X、Hacker News、GitHub 与 Web 搜索，整理出面试流程、能力要求分类与 112 道具体题目及可直接背诵的参考答案。另有小红书补充版（164 条去重搜索结果、224 道题）。交互版支持搜索、分类筛选与折叠自测。
 
 ## 截图
 
@@ -18,7 +18,7 @@
   <img src="./assets/readme/screenshot-home.png" width="800" alt="报告首页：核心结论与调研窗口、来源统计">
 </p>
 <p align="center">
-  <img src="./assets/readme/screenshot-questions.png" width="800" alt="102 道题目与参考答案：搜索框、9 个分类筛选、折叠式题目列表">
+  <img src="./assets/readme/screenshot-questions.png" width="800" alt="112 道题目与参考答案：搜索框、10 个分类筛选、折叠式题目列表">
 </p>
 
 ## 核心结论
@@ -31,7 +31,7 @@ AI Agent 开发岗位的面试重点已经从"会调 LLM API"转向"能把 agent
 
 传统算法题没有完全消失，但不再是主战场；核心区分度来自系统设计、agentic system design、生产复盘、eval 和调试能力。
 
-## 102 道题目 · 9 大分类
+## 112 道题目 · 10 大分类
 
 | 分类 | 题数 | 分类 | 题数 |
 |---|---|---|---|
@@ -39,7 +39,7 @@ AI Agent 开发岗位的面试重点已经从"会调 LLM API"转向"能把 agent
 | 系统设计与架构 | 15 | 安全、Guardrails 与合规 | 10 |
 | RAG 与检索 | 12 | 成本、性能与可靠性 | 12 |
 | 工具调用、MCP 与环境交互 | 12 | Take-home 常见方向 | 8 |
-| Memory、State 与上下文 | 10 | | |
+| Memory、State 与上下文 | 10 | AI Coding 与 AI 全栈开发 | 10 |
 
 参考答案已精简为直接可背诵的版本，默认折叠、适合先自测；展开后保留关键判断、边界与落地要点，关键技术术语可点击查看解释。
 
